@@ -2,8 +2,6 @@
 
 Integrante: Steven Stock
 
-Reconstrucción completa basada en el protocolo y estructura descritos en el README público del repositorio. No es una copia byte a byte de los archivos originales no inspeccionados.
-
 ## Incluye
 - Android Kotlin: login demo, consulta de lectura, control ON/OFF/AUTO, ajuste de umbral, SQLite y cola en memoria.
 - ESP32: servidor HTTP `/lectura` y `/cmd`, HMAC-SHA256, checksum XOR y contador anti-repetición.
