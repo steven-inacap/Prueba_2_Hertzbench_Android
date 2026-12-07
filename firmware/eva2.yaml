@@ -1,0 +1,13 @@
+# Plantilla; ajustar a la sintaxis exacta de la versión Hertzbench instalada.
+name: eva2-monitoriot
+description: App Android y nodo ESP32
+boards:
+  - name: sensor
+    type: esp32
+    firmware: ./firmware/NodoSensor_EVA2.ino
+android:
+  avd: pixel8
+  apk: ./Android/MonitorIoT/app/build/outputs/apk/debug/app-debug.apk
+  package: cl.inacap.monitoriot
+  activity: .MainActivity
+  board_url: http://192.168.4.11/

@@ -1,0 +1,12 @@
+# Crear previamente un AVD con este nombre o reemplazarlo por uno existente.
+name: eva2-monitoriot-second-avd
+boards:
+  - name: sensor
+    type: esp32
+    firmware: ./firmware/NodoSensor_EVA2.ino
+android:
+  avd: pixel_7_api_35
+  apk: ./Android/MonitorIoT/app/build/outputs/apk/debug/app-debug.apk
+  package: cl.inacap.monitoriot
+  activity: .MainActivity
+  board_url: http://192.168.4.11/
