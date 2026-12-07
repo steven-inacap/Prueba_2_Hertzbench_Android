@@ -27,6 +27,4 @@ Login demo: `demo` / `demo123`.
 - Contador repetido o menor: HTTP 409.
 - Acción o rango inválido: HTTP 422.
 - Comando aceptado: HTTP 200.
-
-## Limitaciones que deben declararse
 HTTP no cifra el tráfico. HMAC autentica comandos, pero no aporta confidencialidad. El contador vive en RAM y se reinicia con la placa; para producción debe persistirse en NVS/Preferences.
