@@ -1,5 +1,7 @@
 # MonitorIoT — EVA2 TI3V42
 
+Integrante: Steven Stock
+
 Reconstrucción completa basada en el protocolo y estructura descritos en el README público del repositorio. No es una copia byte a byte de los archivos originales no inspeccionados.
 
 ## Incluye
