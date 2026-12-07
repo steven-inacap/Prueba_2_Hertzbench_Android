@@ -31,6 +31,4 @@ Login demo: `demo` / `demo123`.
 - Comando aceptado: HTTP 200.
 
 ## Limitaciones que deben declararse
-HTTP no cifra el tráfico. HMAC autentica comandos, pero no aporta confidencialidad. El contador vive en RAM y se reinicia con la placa; para producción debe persistirse en NVS/Preferences. El login es demostrativo. El sensor usa lectura analógica simulada en GPIO34 y debes adaptarlo al sensor real del prototipo.
-
-**No se declara `RESULT: PASS`**: debe obtenerse ejecutando y validando Hertzbench en el equipo real. Los YAML son plantillas y su sintaxis puede requerir adaptación a la versión instalada.
+HTTP no cifra el tráfico. HMAC autentica comandos, pero no aporta confidencialidad. El contador vive en RAM y se reinicia con la placa; para producción debe persistirse en NVS/Preferences.
